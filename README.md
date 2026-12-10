@@ -23,8 +23,8 @@ I work where software meets hardware — writing real-time firmware and building
 
 ### ⚡ Featured Work
 
-* **[IoT Fire, Gas & Temperature Monitoring Module](https://abdelazizhassan.dev/projects/fire-monitoring/)** — ESP32 telemetry node with **Firebase RTDB**, **Telegram alerts**, and **HTTPS OTA updates**.
-* **[2-DOF Ball Balancing System](https://abdelazizhassan.dev/projects/ball-balancing/)** — Real-time **STM32 + FreeRTOS** firmware implementing **PID control**, PWM actuation, and USB CDC communication.
+* **[IoT Fire, Gas & Temperature Monitoring Module](https://abdelazizhassan.dev/projects/fire-monitoring/)** — **ESP32 + Dual-Core FreeRTOS** hazard monitor with **Firebase RTDB**, **Telegram alerts**, and **HTTPS OTA updates**.
+* **[Ball Balancing Robot](https://abdelazizhassan.dev/projects/ball-balancing/)** — Real-time **STM32F103 (C / HAL)** firmware executing **2-axis PID**, **3-RPS inverse kinematics**, **50 Hz hardware PWM**, and **USB CDC** communication *(2nd place, Nwat-Alnahda capstone)*.
 
 > Full case studies, architecture diagrams, and demos at **[abdelazizhassan.dev](https://abdelazizhassan.dev)**.
 
